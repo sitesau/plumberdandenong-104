@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1193,
+  "structure": "umbrella",
+  "slug": "plumberdandenong-104",
+  "project": "plumbing-services-dandenong-faq-cb4a830d0fe313503a46a1e8377fd28",
+  "parent_t1_ref": "plumberdandenong-151",
+  "node_role": "feeder",
+  "money_target": "plumberdandenong.au",
+  "primary_kw": "plumbing services dandenong faq",
+  "intended_url": "https://aumedia.neocities.org/plumbing-services-dandenong-faq-cb4a830d0fe313503a46a1e8377fd28/",
+  "tier": "T2",
+  "writeback_nonce": "20eb95ffec96ff75",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/plumberdandenong-151/",
+      "anchor": "plumbing services dandenong red flags",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
